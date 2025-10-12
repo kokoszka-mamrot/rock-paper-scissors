@@ -21,3 +21,10 @@ function computerChoice() {
 }
 
 console.log(computerChoice());
+
+function humanChoice() {
+
+    return prompt("Choose rock, paper or scissors");
+}
+
+console.log(humanChoice());
